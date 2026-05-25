@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mosquetermos Club | Tienda Oficial</title>
+    <meta
+      name="description"
+      content="Mosquetermos Club. Fundado en internet. Bancado por la banda. Drop premium y merch para todos los dias."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+
+    <header class="site-header">
+      <a class="brand-mark" href="#top" aria-label="Mosquetermos Club">
+        <img src="assets/mosquetermos-logo.png" alt="" />
+        <span>Mosquetermos Club</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navegacion principal">
+        <a href="#drop">Drop</a>
+        <a href="#club-store">Club Store</a>
+        <a href="#productos">Productos</a>
+        <a href="#club">Club</a>
+      </nav>
+      <button class="cart-button" type="button" aria-controls="cart" aria-expanded="false">
+        Carrito <span id="cartCount">0</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Mosquetermos Club">
+        <div class="hero-media" aria-hidden="true">
+          <div class="flag-ribbons"></div>
+          <img class="hero-crest" src="assets/mosquetermos-logo.png" alt="" />
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">Drop 001 / Socios Fundadores</p>
+          <h1>Mosquetermos Club</h1>
+          <p class="hero-line">Fundado en internet.<br />Bancado por la banda.</p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#productos">Entrar al drop</a>
+            <a class="secondary-link" href="#club-store">Ver merch diario</a>
+          </div>
+        </div>
+        <div class="drop-strip" aria-hidden="true">
+          <span>La Banda Del Termo</span>
+          <span>Mate / Futbol / Internet</span>
+          <span>Premium Drop + Club Store</span>
+          <span>Sudamerica Online</span>
+        </div>
+      </section>
+
+      <section class="club-statement" id="club">
+        <div>
+          <p class="section-kicker">Manifiesto</p>
+          <h2>Un club para usarlo todos los dias.</h2>
+        </div>
+        <p>
+          Mosquetermos Club mezcla cancha, mate, stream y calle. Hay prendas limitadas para
+          quienes quieren sentirse socios fundadores, y tambien merch mas accesible para
+          llevar la banda al colegio, la facu, el laburo, la previa o la casa.
+        </p>
+      </section>
+
+      <section class="store-modes" aria-label="Lineas de tienda">
+        <article>
+          <span class="mode-tag premium">Linea premium</span>
+          <h2>Drop 001</h2>
+          <p>Hoodies pesados, jerseys, bordados y piezas limitadas con sensacion de coleccion.</p>
+          <a href="#drop">Ver Socios Fundadores</a>
+        </article>
+        <article>
+          <span class="mode-tag daily">Merch diario</span>
+          <h2>Club Store</h2>
+          <p>Remeras, tazas, gorros, stickers y accesorios para que la comunidad pueda entrar facil.</p>
+          <a href="#club-store">Ver tienda completa</a>
+        </article>
+      </section>
+
+      <section class="drop-feature" id="drop">
+        <div class="feature-copy">
+          <p class="section-kicker">Drop 001</p>
+          <h2>Socios Fundadores</h2>
+          <p>
+            La linea mas exclusiva del club: negro carbon, escudo a color, detalles dorados,
+            fit oversize y prendas pensadas como uniforme de primera temporada.
+          </p>
+        </div>
+        <div class="feature-panel">
+          <span class="panel-number">001</span>
+          <img src="assets/mosquetermos-logo.png" alt="" />
+          <span>Fundado en internet</span>
+          <span>Bancado por la banda</span>
+          <span>Club Mosquetermos</span>
+        </div>
+      </section>
+
+      <section class="products-section" id="productos">
+        <div class="section-heading">
+          <p class="section-kicker">Premium drop</p>
+          <h2>Socios fundadores</h2>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-visual hoodie">
+              <span class="garment-label">MTC</span>
+              <span class="garment-back">La Banda<br />Del Termo</span>
+            </div>
+            <div class="product-info">
+              <h3>Hoodie Socios Fundadores</h3>
+              <p>Algodon pesado 500gsm / bordado frontal</p>
+              <div>
+                <span>$89</span>
+                <button type="button" data-product="Hoodie Socios Fundadores" data-price="89">
+                  Agregar
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-visual jersey">
+              <span class="jersey-badge">MTC</span>
+              <span class="jersey-number">10</span>
+            </div>
+            <div class="product-info">
+              <h3>Jersey Club Color</h3>
+              <p>Fit futbol retro / parches tejidos</p>
+              <div>
+                <span>$74</span>
+                <button type="button" data-product="Jersey Club Color" data-price="74">
+                  Agregar
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-visual tee">
+              <span>Mosquetermos</span>
+              <strong>Club</strong>
+            </div>
+            <div class="product-info">
+              <h3>Oversize Tee Escudo</h3>
+              <p>Jersey cotton 260gsm / print vintage</p>
+              <div>
+                <span>$42</span>
+                <button type="button" data-product="Oversize Tee Escudo" data-price="42">
+                  Agregar
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card sold-out">
+            <div class="product-visual scarf">
+              <span>La Banda</span>
+              <span>Del Termo</span>
+            </div>
+            <div class="product-info">
+              <h3>Bufanda Fundadores</h3>
+              <p>Edicion limitada / tejido doble faz</p>
+              <div>
+                <span>$36</span>
+                <button type="button" disabled>Sold out</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="products-section club-store" id="club-store">
+        <div class="section-heading">
+          <p class="section-kicker">Merch menos exclusiva</p>
+          <h2>Club store</h2>
+        </div>
+
+        <div class="product-grid casual-grid">
+          <article class="product-card">
+            <div class="product-visual mug">
+              <span>MATE</span>
+              <strong>MTC</strong>
+            </div>
+            <div class="product-info">
+              <h3>Taza La Banda</h3>
+              <p>Ceramica / ideal para mate cocido, cafe o stream eterno</p>
+              <div>
+                <span>$16</span>
+                <button type="button" data-product="Taza La Banda" data-price="16">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-visual cap">
+              <span>MTC</span>
+            </div>
+            <div class="product-info">
+              <h3>Gorra Club</h3>
+              <p>Logo bordado / colores de seleccion sudamericana</p>
+              <div>
+                <span>$24</span>
+                <button type="button" data-product="Gorra Club" data-price="24">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-visual sticker">
+              <span>Sticker Pack</span>
+              <strong>12 unidades</strong>
+            </div>
+            <div class="product-info">
+              <h3>Pack De Stickers</h3>
+              <p>Escudo, termo, frases internas y banderas</p>
+              <div>
+                <span>$9</span>
+                <button type="button" data-product="Pack De Stickers" data-price="9">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-visual daily-tee">
+              <span>Fundado</span>
+              <strong>En Internet</strong>
+            </div>
+            <div class="product-info">
+              <h3>Remera Diario Club</h3>
+              <p>Mas liviana / colores rotativos / precio entrada</p>
+              <div>
+                <span>$28</span>
+                <button type="button" data-product="Remera Diario Club" data-price="28">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="editorial">
+        <div class="editorial-image">
+          <img src="assets/mosquetermos-logo.png" alt="Escudo Mosquetermos Club" />
+        </div>
+        <div class="editorial-copy">
+          <p class="section-kicker">Identidad del club</p>
+          <h2>Color de tribuna, energia de internet.</h2>
+          <p>
+            El escudo vive a color porque la marca tiene que sentirse latina, futbolera y
+            alegre. La base sigue siendo premium, pero ahora con mas juego: rojo, celeste,
+            dorado, verde mate y azul noche.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" id="cart" aria-hidden="true">
+      <div class="cart-header">
+        <h2>Carrito</h2>
+        <button class="close-cart" type="button" aria-label="Cerrar carrito">Cerrar</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <p class="empty-cart">Todavia no agregaste nada de la banda.</p>
+      </div>
+      <div class="cart-footer">
+        <div>
+          <span>Total</span>
+          <strong id="cartTotal">$0</strong>
+        </div>
+        <button type="button">Finalizar compra</button>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
